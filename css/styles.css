@@ -202,6 +202,14 @@ body *:focus-visible {
   text-decoration: none;
 }
 
+/* Size standalone brand logos with the same responsive font size as the links. */
+.social-logo {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+}
+
 #email-info {
   margin-top:10px;
   font-size: clamp(15px,1.0vw,100px);
