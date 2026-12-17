@@ -180,14 +180,8 @@ body *:focus-visible {
   color: #0C1B33;
 }
 
-#email-icon {
-  font-family: "FontAwesome";
-  color: #0C1B33;
-  font-size: clamp(30px,2.0vw,100px);
-  text-decoration: none;
-}
-
-#github-icon {
+#github-icon,
+#x-icon {
   font-family: "FontAwesomeBrands";
   color: black;
   font-size: clamp(30px,2.0vw,100px);
@@ -197,6 +191,13 @@ body *:focus-visible {
 #linkedin-icon {
   font-family: "FontAwesomeBrands";
   color: #0072b1;
+  font-size: clamp(30px,2.0vw,100px);
+  text-decoration: none;
+}
+
+#scholar-icon {
+  font-family: "FontAwesomeBrands";
+  color: #4285f4;
   font-size: clamp(30px,2.0vw,100px);
   text-decoration: none;
 }
@@ -212,6 +213,11 @@ body *:focus-visible {
   color: #0C1B33;
   margin-left: 5px;
   font-size: clamp(15px,1.0vw,100px);
+}
+
+.link-icon-leading {
+  margin-left: 0;
+  margin-right: 5px;
 }
 
 /* Example content styles */
@@ -472,7 +478,7 @@ a.publication-detail:focus-visible {
 #copyright {
   position:absolute;
   bottom:0;
-  right:0;
+  left:0;
   margin:5px;
   font-size:0.8em; 
 }
@@ -512,6 +518,7 @@ a.publication-detail:focus-visible {
   body {
     position: fixed;
     inset: 0;
+    padding: 0;
     height: 100vh;
     height: 100dvh;
     min-height: 0;
@@ -519,14 +526,21 @@ a.publication-detail:focus-visible {
   }
 
   .main-container {
-    height: calc(100vh - 80px);
-    max-height: calc(100vh - 80px);
-    height: calc(100dvh - 80px);
-    max-height: calc(100dvh - 80px);
+    height: 100vh;
+    max-height: 100vh;
+    height: 100dvh;
+    max-height: 100dvh;
     min-height: 0;
   }
 
+  .left-content {
+    margin-block: 40px;
+  }
+
   .right-content {
+    /* Keep the original resting inset, but scroll it with the content so
+       the column's clipping edges meet the top and bottom of the viewport. */
+    padding-block: 60px;
     min-height: 0;
     overscroll-behavior-y: contain;
   }
